@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación Ricale Academy</title>
+    <link rel="shortcut icon" href="favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>Módulo 1: Introducción al Emprendimiento Turístico</h1>
+        <p class="subtitle">Pon a prueba tus conocimientos</p>
+        
+
+        <div id="quiz-question-container"></div>
+
+        <div class="navigation-container">
+            <button id="prev-btn" class="nav-btn" disabled>← Anterior</button>
+            <button id="next-btn" class="nav-btn">Siguiente →</button>
+        </div>
+
+        <div id="result-container" class="result-box hidden">
+            <h2>Resultado de la Evaluación</h2>
+            <p id="score-text"></p>
+            <button onclick="window.location.reload()" class="reset-btn">Reiniciar Cuestionario</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
