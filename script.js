@@ -29,11 +29,11 @@ const quizData = [
     {
         id: 3,
         question: "03/10 ¿Qué característica de los servicios turísticos impide que estos puedan ser almacenados o inventariados para su venta posterior?",
-        options: { A: "A. Caducidad", B: "B. Estacionalidad", C: "C. Intangibilidad", D: "D. Variabilidad"  },
+        options: { A: "A. Perecibilidad", B: "B. Estacionalidad", C: "C. Intangibilidad", D: "D. Variabilidad"  },
         hint: "Piense en lo que sucede con una habitación de hotel que no se alquila una noche específica.",
         correct: "A",
         feedback: {
-            A: "Respuesta correcta ¡Exacto! La caducidad implica que si un servicio no se consume en el momento de su producción (como un asiento de avión vacío), se pierde definitivamente.",
+            A: "Respuesta correcta ¡Exacto! La perecibilidad implica que si un servicio no se consume en el momento de su producción (como un asiento de avión vacío), se pierde definitivamente.",
             B: "Respuesta incorrecta. La estacionalidad se refiere a los picos de demanda en ciertas fechas, no a la naturaleza perecedera del inventario.",
             C: "Respuesta incorrecta. La intangibilidad trata sobre la naturaleza no física del servicio, mientras que la imposibilidad de guardarlo es un concepto temporal.",
             D: "Respuesta incorrecta. La variabilidad se refiere a los cambios en la calidad del servicio, no a la imposibilidad de guardarlo.",
@@ -67,7 +67,7 @@ const quizData = [
     },
     {
         id: 6,
-        question: "06/10 En Ricale, ¿qué plataforma se utiliza para la autogestión de servicios que NO son aéreos?",
+        question: "06/10 Según la estructura vista de Ricale, ¿qué plataforma se utiliza para la autogestión de servicios que NO son aéreos?",
         options: { A: "A. StayRED", B: "B. GDS-Direct", C: "C. DMC-Portal", D: "D. FlyRED" },
         hint: "El nombre de esta plataforma evoca la idea de 'permanencia' o 'estadía' en inglés.",
         correct: "A",
